@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette — Exact Stitch Tokens */
+  --color-surface: #0B245B;
+  --color-surface-deep: #071940;
+  --color-surface-container-low: #102E6E;
+  --color-surface-container: #163A82;
+  --color-surface-container-high: #1E489B;
+  --color-on-surface: #F8FAFC;
+  --color-on-surface-variant: #CBD5E1;
+  --color-outline: #2B59B5;
+  --color-outline-variant: #3B6ED0;
+  --color-primary: #00F5D4;
+  --color-on-primary: #070B14;
+  --color-primary-container: #00382F;
+  --color-on-primary-container: #B6FFED;
+  --color-secondary: #39FF14;
+  --color-on-secondary: #070B14;
+  --color-secondary-container: #053900;
+  --color-on-secondary-container: #CBFFB6;
+  --color-mint: #10B981;
+  --color-on-mint: #070B14;
+  --color-tertiary: #A855F7;
+  --color-on-tertiary: #070B14;
+  --color-tertiary-container: #2C0051;
+  --color-on-tertiary-container: #F0DBFF;
+  --color-error: #FF4D6D;
+  --color-on-error: #070B14;
+  --color-error-container: #410002;
+  --color-on-error-container: #FFDAD6;
+  --color-warning: #F59E0B;
+  --color-on-warning: #070B14;
+  --color-warning-container: #3B2200;
+  --color-on-warning-container: #FDE68A;
+
+  /* Fonts */
+  --font-display: "Red Hat Display", sans-serif;
+  --font-headline: "Red Hat Display", sans-serif;
+  --font-title: "Radio Canada Big", sans-serif;
+  --font-body: "Radio Canada Big", sans-serif;
+  --font-label: "Radio Canada Big", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Type Scale */
+  --text-display-lg: 2.25rem;
+  --text-display-lg--line-height: 2.625rem;
+  --text-display-lg--letter-spacing: -0.03em;
+
+  --text-headline-lg: 1.5rem;
+  --text-headline-lg--line-height: 1.875rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+
+  --text-headline-md: 1.25rem;
+  --text-headline-md--line-height: 1.625rem;
+  --text-headline-md--letter-spacing: -0.012em;
+
+  --text-title-lg: 1.125rem;
+  --text-title-lg--line-height: 1.5rem;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.125rem;
+  --text-label-lg--letter-spacing: 0.006em;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.012em;
+
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.125rem;
+  --text-mono-md--letter-spacing: 0.012em;
+
+  /* Spacing aliases matching Stitch tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-12: 12px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+
+  /* Motion */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+html,
+body {
+  background-color: #0b245b;
+  color: #f8fafc;
+}
+
+/* Clean custom scrollbars for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle custom scrollbar on desktop */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b245b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b59b5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b6ed0;
+}
+
+/* Focus visibility for accessibility */
+:focus-visible {
+  outline: 2px solid #00f5d4;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

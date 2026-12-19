@@ -1,0 +1,6 @@
+{
+  "name": "ArogyaPulse",
+  "description": "All-in-one digital healthcare hub featuring instant pharmacy delivery, diagnostic lab booking, AI symptom triage, home nursing, medical equipment rentals, ABDM health records vault, and cashless insurance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
